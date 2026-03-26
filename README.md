@@ -10,7 +10,7 @@ A simple application that demonstrates basic state management and event handling
 - Uses useState hook
 - Demonstrates onClick events
 
-
+![Counter Screenshot](./react-practical-demos/counter-app/src/assets/counter-app-pic.PNG)
 
 ### 2. Form Validation
 A controlled form that validates user input.
@@ -19,6 +19,8 @@ A controlled form that validates user input.
 - Uses onChange and onSubmit events
 - Displays error messages
 
+ ![Form Validation Screenshot](./react-practical-demos/form-validation-app/src/assets/form-validation-app-pic.PNG) 
+
 ### 3. Shopping Cart App
 A more advanced application demonstrating complex state management.
 - Add and remove products
@@ -26,6 +28,8 @@ A more advanced application demonstrating complex state management.
 - Filter products by category
 - Calculate total using derived state
 - Uses array methods like map, filter, and reduce
+
+![Shopping Cart Screenshot](./react-practical-demos/shopping-cart-app/src/assets/shopping-cart-pic.PNG)
 
 ## Concepts Covered
 
